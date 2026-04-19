@@ -1,0 +1,5 @@
+.svelte-kit
+.github
+node_modules
+build
+bun.lock
